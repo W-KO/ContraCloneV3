@@ -1,0 +1,3249 @@
+fileFormatVersion: 2
+guid: 2428ace09ea2d7f499e7a23229d1dbc0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7744305201448557794
+    second: Contra_enemies_0
+  - first:
+      213: -4460487481195292085
+    second: Contra_enemies_1
+  - first:
+      213: -8457538965618725562
+    second: Contra_enemies_2
+  - first:
+      213: 9076758606079650605
+    second: Contra_enemies_3
+  - first:
+      213: 3977494010357023003
+    second: Contra_enemies_4
+  - first:
+      213: -6791940301487031184
+    second: Contra_enemies_5
+  - first:
+      213: 8928169333840611699
+    second: Contra_enemies_6
+  - first:
+      213: -6247663594246676381
+    second: Contra_enemies_7
+  - first:
+      213: -2696234281125488899
+    second: Contra_enemies_8
+  - first:
+      213: -4092117121096670796
+    second: Contra_enemies_9
+  - first:
+      213: -8671345302431699888
+    second: Contra_enemies_10
+  - first:
+      213: -2334584161934909909
+    second: Contra_enemies_11
+  - first:
+      213: -5817858042987211321
+    second: Contra_enemies_12
+  - first:
+      213: 7247255349419167781
+    second: Contra_enemies_13
+  - first:
+      213: 6316992249273220025
+    second: Contra_enemies_14
+  - first:
+      213: -5887201706394497463
+    second: Contra_enemies_15
+  - first:
+      213: -7477868693498016814
+    second: Contra_enemies_16
+  - first:
+      213: -6838195581596394870
+    second: Contra_enemies_17
+  - first:
+      213: -5546058579746215754
+    second: Contra_enemies_18
+  - first:
+      213: 1407004125804459124
+    second: Contra_enemies_19
+  - first:
+      213: 442394466719191490
+    second: Contra_enemies_20
+  - first:
+      213: -6637751763654452800
+    second: Contra_enemies_21
+  - first:
+      213: -8551949991304613511
+    second: Contra_enemies_22
+  - first:
+      213: -8672290140752252419
+    second: Contra_enemies_23
+  - first:
+      213: -960444629486472259
+    second: Contra_enemies_24
+  - first:
+      213: -5355575402381227272
+    second: Contra_enemies_25
+  - first:
+      213: 3651731350183092410
+    second: Contra_enemies_26
+  - first:
+      213: 7073259051527029835
+    second: Contra_enemies_27
+  - first:
+      213: 5439978827561546313
+    second: Contra_enemies_28
+  - first:
+      213: 3959596836044953776
+    second: Contra_enemies_29
+  - first:
+      213: -643596426594307280
+    second: Contra_enemies_30
+  - first:
+      213: -5844283451000478099
+    second: Contra_enemies_31
+  - first:
+      213: -4643380544794120798
+    second: Contra_enemies_32
+  - first:
+      213: -469223789275431039
+    second: Contra_enemies_33
+  - first:
+      213: 9130620149544839833
+    second: Contra_enemies_34
+  - first:
+      213: -8154576397233814009
+    second: Contra_enemies_35
+  - first:
+      213: 8565134008898781660
+    second: Contra_enemies_36
+  - first:
+      213: 315337925425651905
+    second: Contra_enemies_37
+  - first:
+      213: -203837737966556777
+    second: Contra_enemies_38
+  - first:
+      213: -2328901015591570231
+    second: Contra_enemies_39
+  - first:
+      213: -3633971599020797343
+    second: Contra_enemies_40
+  - first:
+      213: 8119550353476657717
+    second: Contra_enemies_41
+  - first:
+      213: -1376600239083013494
+    second: Contra_enemies_42
+  - first:
+      213: -6625529954248398696
+    second: Contra_enemies_43
+  - first:
+      213: -1129537372761317449
+    second: Contra_enemies_44
+  - first:
+      213: 6790011763336141039
+    second: Contra_enemies_45
+  - first:
+      213: 1140560702792597000
+    second: Contra_enemies_46
+  - first:
+      213: 6036165368311921824
+    second: Contra_enemies_47
+  - first:
+      213: 6837528599823360752
+    second: Contra_enemies_48
+  - first:
+      213: 2166039944378670880
+    second: Contra_enemies_49
+  - first:
+      213: -4030721368426076279
+    second: Contra_enemies_50
+  - first:
+      213: 3809808075355488629
+    second: Contra_enemies_51
+  - first:
+      213: -5545691896331830252
+    second: Contra_enemies_52
+  - first:
+      213: -7275888411108567741
+    second: Contra_enemies_53
+  - first:
+      213: 8823327667949291595
+    second: Contra_enemies_54
+  - first:
+      213: 1211453193799040168
+    second: Contra_enemies_55
+  - first:
+      213: -1992510384815520432
+    second: Contra_enemies_56
+  - first:
+      213: -7999580942152849107
+    second: Contra_enemies_57
+  - first:
+      213: 6738694675389274817
+    second: Contra_enemies_58
+  - first:
+      213: 7549565626840061066
+    second: Contra_enemies_59
+  - first:
+      213: -8440024799602080740
+    second: Contra_enemies_60
+  - first:
+      213: 5889990520586765838
+    second: Contra_enemies_61
+  - first:
+      213: 1831632048117080820
+    second: Contra_enemies_62
+  - first:
+      213: -3301826185949348980
+    second: Contra_enemies_63
+  - first:
+      213: 5372708149447935761
+    second: Contra_enemies_64
+  - first:
+      213: -2155140755234450302
+    second: Contra_enemies_65
+  - first:
+      213: -860410254686876539
+    second: Contra_enemies_66
+  - first:
+      213: -3454969871540197470
+    second: Contra_enemies_67
+  - first:
+      213: 8368831359641282433
+    second: Contra_enemies_68
+  - first:
+      213: -1669030319619032980
+    second: Contra_enemies_69
+  - first:
+      213: 8201103237369974246
+    second: Contra_enemies_70
+  - first:
+      213: 6241857084914064041
+    second: Contra_enemies_71
+  - first:
+      213: 5872945984166360665
+    second: Contra_enemies_72
+  - first:
+      213: 4028698385178411867
+    second: Contra_enemies_73
+  - first:
+      213: 8908478846453414487
+    second: Contra_enemies_74
+  - first:
+      213: -6758566645324321248
+    second: Contra_enemies_75
+  - first:
+      213: -8676522474712917427
+    second: Contra_enemies_76
+  - first:
+      213: -4162486939497294567
+    second: Contra_enemies_77
+  - first:
+      213: 8280745116185769919
+    second: Contra_enemies_78
+  - first:
+      213: 7929467234782882584
+    second: Contra_enemies_79
+  - first:
+      213: -8594878950627055453
+    second: Contra_enemies_80
+  - first:
+      213: 6563932444741954967
+    second: Contra_enemies_81
+  - first:
+      213: -877246125873875497
+    second: Contra_enemies_82
+  - first:
+      213: 2761500116030242338
+    second: Contra_enemies_83
+  - first:
+      213: 1653467762479674752
+    second: Contra_enemies_84
+  - first:
+      213: 85825858810265958
+    second: Contra_enemies_85
+  - first:
+      213: 522876044390220421
+    second: Contra_enemies_86
+  - first:
+      213: 1051217344565923697
+    second: Contra_enemies_87
+  - first:
+      213: -2362136929290852995
+    second: Contra_enemies_88
+  - first:
+      213: 7876860401604258404
+    second: Contra_enemies_89
+  - first:
+      213: 8355334325775128321
+    second: Contra_enemies_90
+  - first:
+      213: -6011393567513503452
+    second: Contra_enemies_91
+  - first:
+      213: -2536507394012947287
+    second: Contra_enemies_92
+  - first:
+      213: 3345673634702219842
+    second: Contra_enemies_93
+  - first:
+      213: 30008728529312866
+    second: Contra_enemies_94
+  - first:
+      213: -2724684802523704723
+    second: Contra_enemies_95
+  - first:
+      213: 1193148596701521074
+    second: Contra_enemies_96
+  - first:
+      213: -6455258548545357557
+    second: Contra_enemies_97
+  - first:
+      213: -6120768135546402876
+    second: Contra_enemies_98
+  - first:
+      213: -2640785723505023958
+    second: Contra_enemies_99
+  - first:
+      213: -2912925675301522731
+    second: Contra_enemies_100
+  - first:
+      213: -8393580427203858881
+    second: Contra_enemies_101
+  - first:
+      213: -6667871587766933436
+    second: Contra_enemies_102
+  - first:
+      213: -547615798448346099
+    second: Contra_enemies_103
+  - first:
+      213: 2915935412448238104
+    second: Contra_enemies_104
+  - first:
+      213: 5415321472407647999
+    second: Contra_enemies_105
+  - first:
+      213: -2415373827135459371
+    second: Contra_enemies_106
+  - first:
+      213: 5960346002518853528
+    second: Contra_enemies_107
+  - first:
+      213: -5941281202989915913
+    second: Contra_enemies_108
+  - first:
+      213: 4541839015384419093
+    second: Contra_enemies_109
+  - first:
+      213: 3598098158168054350
+    second: Contra_enemies_110
+  - first:
+      213: -5541635290012429623
+    second: Contra_enemies_111
+  - first:
+      213: -5147859348171575489
+    second: Contra_enemies_112
+  - first:
+      213: -4650741550735854839
+    second: Contra_enemies_113
+  - first:
+      213: -3694465413283233201
+    second: Contra_enemies_114
+  - first:
+      213: 6477080442140374062
+    second: Contra_enemies_115
+  - first:
+      213: -1669447625631337529
+    second: Contra_enemies_116
+  - first:
+      213: -2203695309114290354
+    second: Contra_enemies_117
+  - first:
+      213: -7012259501785763598
+    second: Contra_enemies_118
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Contra_enemies_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 284
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec1d84bc8c497b60800000000000000
+      internalID: 7744305201448557794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_1
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 283
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a174eb44a2912c0800000000000000
+      internalID: -4460487481195292085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_2
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 284
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d6548ee19c0aa80800000000000000
+      internalID: -8457538965618725562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_3
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 284
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2be85b8cdf17fd70800000000000000
+      internalID: 9076758606079650605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_4
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 284
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b11039f8ab5e23730800000000000000
+      internalID: 3977494010357023003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_5
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 284
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07cb432f74e2eb1a0800000000000000
+      internalID: -6791940301487031184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_6
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 284
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3790b16a4ba37eb70800000000000000
+      internalID: 8928169333840611699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_7
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 284
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36069c40017db49a0800000000000000
+      internalID: -6247663594246676381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_8
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 284
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6d842e43d059ad0800000000000000
+      internalID: -2696234281125488899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_9
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 284
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b12db9c821e537c0800000000000000
+      internalID: -4092117121096670796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_10
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 284
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c6ec3e36139a780800000000000000
+      internalID: -8671345302431699888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_11
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 284
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2edd99e214e99fd0800000000000000
+      internalID: -2334584161934909909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_12
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 284
+        width: 15
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5191a2fe0d24fa0800000000000000
+      internalID: -5817858042987211321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_13
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 284
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520ddaab75c639460800000000000000
+      internalID: 7247255349419167781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_14
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 284
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb73da5bf67aa750800000000000000
+      internalID: 6316992249273220025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_15
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 248
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e48416d357c4ea0800000000000000
+      internalID: -5887201706394497463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_16
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 253
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db490fea06493890800000000000000
+      internalID: -7477868693498016814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_17
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 249
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a1d4e4959d911a0800000000000000
+      internalID: -6838195581596394870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_18
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 249
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b828b22b117803b0800000000000000
+      internalID: -5546058579746215754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_19
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 256
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474751c3ccea68310800000000000000
+      internalID: 1407004125804459124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_20
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 248
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1556f6c63b32600800000000000000
+      internalID: 442394466719191490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_21
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 248
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9572470f7f1e3a0800000000000000
+      internalID: -6637751763654452800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_22
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 253
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97132670bce515980800000000000000
+      internalID: -8551949991304613511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_23
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 249
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1f6539016d5a780800000000000000
+      internalID: -8672290140752252419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_24
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 249
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3f609b2b0dba2f0800000000000000
+      internalID: -960444629486472259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_25
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 256
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa4f3deb8c2da5b0800000000000000
+      internalID: -5355575402381227272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_26
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 248
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab022d6b05e8da230800000000000000
+      internalID: 3651731350183092410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_27
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 265
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44c592b1a3492260800000000000000
+      internalID: 7073259051527029835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_28
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 266
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942b372ebefae7b40800000000000000
+      internalID: 5439978827561546313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_29
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 266
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b85832f75053f630800000000000000
+      internalID: 3959596836044953776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_30
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 265
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033b22eb57c7117f0800000000000000
+      internalID: -643596426594307280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_31
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 266
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d662c686a2fe4eea0800000000000000
+      internalID: -5844283451000478099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_32
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 266
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad26960ff56f8fb0800000000000000
+      internalID: -4643380544794120798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_33
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 266
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f3310237bfc79f0800000000000000
+      internalID: -469223789275431039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_34
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 246
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ae4a066aa76be70800000000000000
+      internalID: 9130620149544839833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_35
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 248
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7060815b8ff15de80800000000000000
+      internalID: -8154576397233814009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_36
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 248
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1870640087dd670800000000000000
+      internalID: 8565134008898781660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_37
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 247
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c064352c2e406400800000000000000
+      internalID: 315337925425651905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_38
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 237
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7992fa448a2db2df0800000000000000
+      internalID: -203837737966556777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_39
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 237
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c43e988dd41eafd0800000000000000
+      internalID: -2328901015591570231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_40
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 213
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162d184951a819dc0800000000000000
+      internalID: -3633971599020797343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_41
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 212
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532afdaf6007ea070800000000000000
+      internalID: 8119550353476657717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_42
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 213
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a3db7406555ece0800000000000000
+      internalID: -1376600239083013494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_43
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 213
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89860543c936d04a0800000000000000
+      internalID: -6625529954248398696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_44
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 198
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf98087eb31350f0800000000000000
+      internalID: -1129537372761317449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_45
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 211
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8df5649b7fa3e50800000000000000
+      internalID: 6790011763336141039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_46
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 223
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ef8be8ae514df00800000000000000
+      internalID: 1140560702792597000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_47
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 223
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac3fb7eb64c4c350800000000000000
+      internalID: 6036165368311921824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_48
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 223
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2ab06e808c3ee50800000000000000
+      internalID: 6837528599823360752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_49
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 223
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f5ffd6ad15f0e10800000000000000
+      internalID: 2166039944378670880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_50
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 223
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987236665400018c0800000000000000
+      internalID: -4030721368426076279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_51
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 223
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5718af162482fd430800000000000000
+      internalID: 3809808075355488629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_52
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 187
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41cf0654a9eb903b0800000000000000
+      internalID: -5545691896331830252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_53
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 187
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3451e761a0ad60b90800000000000000
+      internalID: -7275888411108567741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_54
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 196
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b484ef814c1c27a70800000000000000
+      internalID: 8823327667949291595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_55
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 188
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac776ed242ffc010800000000000000
+      internalID: 1211453193799040168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_56
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 184
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0554bcd9c5e2954e0800000000000000
+      internalID: -1992510384815520432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_57
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 177
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29aef64487cbf090800000000000000
+      internalID: -7999580942152849107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_58
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 173
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cad468aa17a48d50800000000000000
+      internalID: 6738694675389274817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_59
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 184
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a841d4430f175c860800000000000000
+      internalID: 7549565626840061066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_60
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 187
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c140b3479220fda80800000000000000
+      internalID: -8440024799602080740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_62
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 189
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f26d33b4a34b6910800000000000000
+      internalID: 1831632048117080820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_63
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 152
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8bf764e39e8d22d0800000000000000
+      internalID: -3301826185949348980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_64
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 151
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117c0b99891bf8a40800000000000000
+      internalID: 5372708149447935761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_65
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 151
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284984bc6e66712e0800000000000000
+      internalID: -2155140755234450302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_66
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 151
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c09489e653f04f0800000000000000
+      internalID: -860410254686876539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_67
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 153
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a76b21053b7d00d0800000000000000
+      internalID: -3454969871540197470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_68
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 151
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187619818cf042470800000000000000
+      internalID: 8368831359641282433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_69
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 151
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6830c764c966d8e0800000000000000
+      internalID: -1669030319619032980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_70
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 147
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed4ebd61fb20d170800000000000000
+      internalID: 8201103237369974246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_71
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 145
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aade0da2f78f9650800000000000000
+      internalID: 6241857084914064041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_72
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 153
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956fa43a145e08150800000000000000
+      internalID: 5872945984166360665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_73
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 153
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53cfbb16dfc8e730800000000000000
+      internalID: 4028698385178411867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_74
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 110
+        width: 17
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75affebcf4641ab70800000000000000
+      internalID: 8908478846453414487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_75
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 110
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ee3aac17fb432a0800000000000000
+      internalID: -6758566645324321248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_76
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 143
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a1b0987ccc69780800000000000000
+      internalID: -8676522474712917427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_77
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 143
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9159f0dae20eb36c0800000000000000
+      internalID: -4162486939497294567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_78
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 110
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7bdc55fcd1be270800000000000000
+      internalID: 8280745116185769919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_79
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 109
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b255b10702b0e60800000000000000
+      internalID: 7929467234782882584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_80
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 110
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8646cc12bd8b880800000000000000
+      internalID: -8594878950627055453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_81
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 110
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d618208c5c71b50800000000000000
+      internalID: 6563932444741954967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_82
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 124
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d533bedb4563d3f0800000000000000
+      internalID: -877246125873875497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_83
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 110
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ebe2779b1d25620800000000000000
+      internalID: 2761500116030242338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_84
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 110
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08539266b2c42f610800000000000000
+      internalID: 1653467762479674752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_85
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 110
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661cde2f92ae03100800000000000000
+      internalID: 85825858810265958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_86
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 110
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582c077fdf0a14700800000000000000
+      internalID: 522876044390220421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_87
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 110
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fc494fa9ca69e00800000000000000
+      internalID: 1051217344565923697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_88
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 110
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7569ca5af0083fd0800000000000000
+      internalID: -2362136929290852995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_89
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 110
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a66f64dca305d60800000000000000
+      internalID: 7876860401604258404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_90
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 110
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10754730d4c14f370800000000000000
+      internalID: 8355334325775128321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_91
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 65
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4291a4b666d339ca0800000000000000
+      internalID: -6011393567513503452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_92
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 64
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acd4b1d6f38cccd0800000000000000
+      internalID: -2536507394012947287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_93
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 67
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ad0d2d1783e6e20800000000000000
+      internalID: 3345673634702219842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_94
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 67
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c962497cc9a6000800000000000000
+      internalID: 30008728529312866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_95
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 67
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d625bacab99ff2ad0800000000000000
+      internalID: -2724684802523704723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_96
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 67
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b466aeb35aee8010800000000000000
+      internalID: 1193148596701521074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_97
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 67
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0976a03d805a66a0800000000000000
+      internalID: -6455258548545357557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_98
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 67
+        width: 12
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c70a385fc9ae0ba0800000000000000
+      internalID: -6120768135546402876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_99
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 62
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a246f8e306b0a5bd0800000000000000
+      internalID: -2640785723505023958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_100
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 30
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2b98a18853397d0800000000000000
+      internalID: -2912925675301522731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_101
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 27
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ea7d29213048b80800000000000000
+      internalID: -8393580427203858881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_102
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 26
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4486b3b6e16f673a0800000000000000
+      internalID: -6667871587766933436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_103
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 26
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c281c255a7668f0800000000000000
+      internalID: -547615798448346099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_104
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 28
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a95feeecb777820800000000000000
+      internalID: 2915935412448238104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_105
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 31
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff637630036172b40800000000000000
+      internalID: 5415321472407647999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_106
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 26
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dfa0d92d4eda7ed0800000000000000
+      internalID: -2415373827135459371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_107
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 26
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8974e8a2c1767b250800000000000000
+      internalID: 5960346002518853528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_108
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 26
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0a41169345c8da0800000000000000
+      internalID: -5941281202989915913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_109
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 26
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b8ff2558ad70f30800000000000000
+      internalID: 4541839015384419093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_110
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 31
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a189816330fe130800000000000000
+      internalID: 3598098158168054350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_111
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 8
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c25a0880182813b0800000000000000
+      internalID: -5541635290012429623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_112
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f2f8682312f88b0800000000000000
+      internalID: -5147859348171575489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_113
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 6
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9037d36433f357fb0800000000000000
+      internalID: -4650741550735854839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_114
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 6
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42494ed74f9abcc0800000000000000
+      internalID: -3694465413283233201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_115
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 6
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e243867585633e950800000000000000
+      internalID: 6477080442140374062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_116
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 8
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3ff17ca3ee4d8e0800000000000000
+      internalID: -1669447625631337529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_117
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 11
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f4c03cac6ea61e0800000000000000
+      internalID: -2203695309114290354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_118
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 6
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0b33bb2237fae90800000000000000
+      internalID: -7012259501785763598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_61
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 191
+        width: 3
+        height: 3
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a99ef72a839d26f438dbe0b2aeb83995
+      internalID: 5889990520586765838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Contra_enemies_119
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 190
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c426ceff20e60c4e9527a602e63dd6e
+      internalID: 830839132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d5544569a387a48439561be9dabcfec3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Contra_enemies_0: 7744305201448557794
+      Contra_enemies_1: -4460487481195292085
+      Contra_enemies_10: -8671345302431699888
+      Contra_enemies_100: -2912925675301522731
+      Contra_enemies_101: -8393580427203858881
+      Contra_enemies_102: -6667871587766933436
+      Contra_enemies_103: -547615798448346099
+      Contra_enemies_104: 2915935412448238104
+      Contra_enemies_105: 5415321472407647999
+      Contra_enemies_106: -2415373827135459371
+      Contra_enemies_107: 5960346002518853528
+      Contra_enemies_108: -5941281202989915913
+      Contra_enemies_109: 4541839015384419093
+      Contra_enemies_11: -2334584161934909909
+      Contra_enemies_110: 3598098158168054350
+      Contra_enemies_111: -5541635290012429623
+      Contra_enemies_112: -5147859348171575489
+      Contra_enemies_113: -4650741550735854839
+      Contra_enemies_114: -3694465413283233201
+      Contra_enemies_115: 6477080442140374062
+      Contra_enemies_116: -1669447625631337529
+      Contra_enemies_117: -2203695309114290354
+      Contra_enemies_118: -7012259501785763598
+      Contra_enemies_119: 830839132
+      Contra_enemies_12: -5817858042987211321
+      Contra_enemies_13: 7247255349419167781
+      Contra_enemies_14: 6316992249273220025
+      Contra_enemies_15: -5887201706394497463
+      Contra_enemies_16: -7477868693498016814
+      Contra_enemies_17: -6838195581596394870
+      Contra_enemies_18: -5546058579746215754
+      Contra_enemies_19: 1407004125804459124
+      Contra_enemies_2: -8457538965618725562
+      Contra_enemies_20: 442394466719191490
+      Contra_enemies_21: -6637751763654452800
+      Contra_enemies_22: -8551949991304613511
+      Contra_enemies_23: -8672290140752252419
+      Contra_enemies_24: -960444629486472259
+      Contra_enemies_25: -5355575402381227272
+      Contra_enemies_26: 3651731350183092410
+      Contra_enemies_27: 7073259051527029835
+      Contra_enemies_28: 5439978827561546313
+      Contra_enemies_29: 3959596836044953776
+      Contra_enemies_3: 9076758606079650605
+      Contra_enemies_30: -643596426594307280
+      Contra_enemies_31: -5844283451000478099
+      Contra_enemies_32: -4643380544794120798
+      Contra_enemies_33: -469223789275431039
+      Contra_enemies_34: 9130620149544839833
+      Contra_enemies_35: -8154576397233814009
+      Contra_enemies_36: 8565134008898781660
+      Contra_enemies_37: 315337925425651905
+      Contra_enemies_38: -203837737966556777
+      Contra_enemies_39: -2328901015591570231
+      Contra_enemies_4: 3977494010357023003
+      Contra_enemies_40: -3633971599020797343
+      Contra_enemies_41: 8119550353476657717
+      Contra_enemies_42: -1376600239083013494
+      Contra_enemies_43: -6625529954248398696
+      Contra_enemies_44: -1129537372761317449
+      Contra_enemies_45: 6790011763336141039
+      Contra_enemies_46: 1140560702792597000
+      Contra_enemies_47: 6036165368311921824
+      Contra_enemies_48: 6837528599823360752
+      Contra_enemies_49: 2166039944378670880
+      Contra_enemies_5: -6791940301487031184
+      Contra_enemies_50: -4030721368426076279
+      Contra_enemies_51: 3809808075355488629
+      Contra_enemies_52: -5545691896331830252
+      Contra_enemies_53: -7275888411108567741
+      Contra_enemies_54: 8823327667949291595
+      Contra_enemies_55: 1211453193799040168
+      Contra_enemies_56: -1992510384815520432
+      Contra_enemies_57: -7999580942152849107
+      Contra_enemies_58: 6738694675389274817
+      Contra_enemies_59: 7549565626840061066
+      Contra_enemies_6: 8928169333840611699
+      Contra_enemies_60: -8440024799602080740
+      Contra_enemies_61: 5889990520586765838
+      Contra_enemies_62: 1831632048117080820
+      Contra_enemies_63: -3301826185949348980
+      Contra_enemies_64: 5372708149447935761
+      Contra_enemies_65: -2155140755234450302
+      Contra_enemies_66: -860410254686876539
+      Contra_enemies_67: -3454969871540197470
+      Contra_enemies_68: 8368831359641282433
+      Contra_enemies_69: -1669030319619032980
+      Contra_enemies_7: -6247663594246676381
+      Contra_enemies_70: 8201103237369974246
+      Contra_enemies_71: 6241857084914064041
+      Contra_enemies_72: 5872945984166360665
+      Contra_enemies_73: 4028698385178411867
+      Contra_enemies_74: 8908478846453414487
+      Contra_enemies_75: -6758566645324321248
+      Contra_enemies_76: -8676522474712917427
+      Contra_enemies_77: -4162486939497294567
+      Contra_enemies_78: 8280745116185769919
+      Contra_enemies_79: 7929467234782882584
+      Contra_enemies_8: -2696234281125488899
+      Contra_enemies_80: -8594878950627055453
+      Contra_enemies_81: 6563932444741954967
+      Contra_enemies_82: -877246125873875497
+      Contra_enemies_83: 2761500116030242338
+      Contra_enemies_84: 1653467762479674752
+      Contra_enemies_85: 85825858810265958
+      Contra_enemies_86: 522876044390220421
+      Contra_enemies_87: 1051217344565923697
+      Contra_enemies_88: -2362136929290852995
+      Contra_enemies_89: 7876860401604258404
+      Contra_enemies_9: -4092117121096670796
+      Contra_enemies_90: 8355334325775128321
+      Contra_enemies_91: -6011393567513503452
+      Contra_enemies_92: -2536507394012947287
+      Contra_enemies_93: 3345673634702219842
+      Contra_enemies_94: 30008728529312866
+      Contra_enemies_95: -2724684802523704723
+      Contra_enemies_96: 1193148596701521074
+      Contra_enemies_97: -6455258548545357557
+      Contra_enemies_98: -6120768135546402876
+      Contra_enemies_99: -2640785723505023958
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
