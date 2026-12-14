@@ -7,7 +7,7 @@ public class Damageable : MonoBehaviour
     public int MaxHitPoints = 3;
     public int HitPoints = 3;
 
-    UnityEvent onDeath;
+    public UnityEngine.Events.UnityEvent onDeath;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
