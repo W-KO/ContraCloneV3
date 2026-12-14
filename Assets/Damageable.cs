@@ -1,0 +1,35 @@
+using UnityEngine;
+using UnityEngine.Events;
+
+public class Damageable : MonoBehaviour
+{
+
+    public int MaxHitPoints = 3;
+    public int HitPoints = 3;
+
+    UnityEvent onDeath;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+
+        HitPoints = MaxHitPoints;
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        if (HitPoints <= 0)
+        {
+            //onDeath.Invoke();
+            Destroy(gameObject);
+        }
+    }
+
+    public void takeDamage(int amount)
+    {
+        HitPoints -= amount;
+    }
+
+}

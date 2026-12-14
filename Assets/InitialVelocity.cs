@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class InitialVelocity : MonoBehaviour
 {
-    float speed;
+    public float speed = 5f;
 
     void Start()
     {

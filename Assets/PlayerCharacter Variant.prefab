@@ -297,6 +297,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 467215095949971537, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7895591008600584569}
+    - targetCorrespondingSourceObject: {fileID: 467215095949971537, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6034089354514323475}
+    - targetCorrespondingSourceObject: {fileID: 467215095949971537, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2723415378238582712}
   m_SourcePrefab: {fileID: 100100000, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
 --- !u!1 &640400155093342249 stripped
 GameObject:
@@ -317,7 +323,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   camera: {fileID: 66241539656987815}
   gun: {fileID: 3466062467493472558}
-  movement: {fileID: 0}
+  movecomponent: {fileID: 0}
 --- !u!114 &7895591008600584569
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -335,9 +341,36 @@ MonoBehaviour:
   jumpSpeed: 15
   isGrounded: 0
   moveInput: {x: 0, y: 0}
-  isJumpRequested: 0
   groundCheck: {fileID: 4835654001567854494}
   terrainLayerMask: 0
+--- !u!114 &6034089354514323475
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 640400155093342249}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dba46ec0236a7ef4d8858f8469e47394, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
+  MaxHitPoints: 3
+  HitPoints: 3
+--- !u!114 &2723415378238582712
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 640400155093342249}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dba46ec0236a7ef4d8858f8469e47394, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
+  MaxHitPoints: 10
+  HitPoints: 3
 --- !u!4 &2945944054442122234 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2772759046804968322, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}

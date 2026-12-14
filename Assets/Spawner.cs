@@ -18,6 +18,7 @@ public class Spawner : MonoBehaviour // Class declaration
 
         if (secondsPassed > spawnIntervalSeconds && isSpawning)
         {
+            secondsPassed = 0.0f;
             Instantiate(prefabToSpawn, transform.position, transform.rotation);
         }
     }

@@ -68,9 +68,13 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3931744034697963215, guid: 507e7814fb9414647b4b89e15bf2ab28, type: 3}
+      propertyPath: damageLayerMask
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 8661066752760045526, guid: 507e7814fb9414647b4b89e15bf2ab28, type: 3}
       propertyPath: m_Name
-      value: EnemyProjectile Variant Variant
+      value: EnemyProjectile Variant
       objectReference: {fileID: 0}
     - target: {fileID: 8661066752760045526, guid: 507e7814fb9414647b4b89e15bf2ab28, type: 3}
       propertyPath: m_Layer
