@@ -29,7 +29,7 @@ public class DamageOnContact : MonoBehaviour
         if (collision.gameObject.layer == damageLayerMask) {
 
             Debug.Log("WORKING!!!!");
-            Destroy(gameObject);
+            
 
             if (collision.gameObject.GetComponent<Damageable>())
             {
