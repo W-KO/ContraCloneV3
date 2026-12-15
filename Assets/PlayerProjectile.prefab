@@ -186,12 +186,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
   damageLayerMask: 7
+  contactLayerMask: 3
   damageAmount: 1
   HurtBox: {fileID: 0}
-  SpawnOnDamage: {fileID: 0}
+  SpawnOnDamage: {fileID: 4612139694112551305, guid: c77e1ea67bb355e4f836da19ef1ced3f, type: 3}
   SpawnOnContact: {fileID: 0}
-  destroySelfOnDamage: 0
-  destroySelfOnContact: 0
+  destroySelfOnDamage: 1
+  destroySelfOnContact: 1
 --- !u!82 &2696944861426097595
 AudioSource:
   m_ObjectHideFlags: 0
@@ -302,9 +303,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DamageOnContact
   damageLayerMask: 0
+  contactLayerMask: 0
   damageAmount: 1
   HurtBox: {fileID: 0}
   SpawnOnDamage: {fileID: 4612139694112551305, guid: c77e1ea67bb355e4f836da19ef1ced3f, type: 3}
   SpawnOnContact: {fileID: 4612139694112551305, guid: c77e1ea67bb355e4f836da19ef1ced3f, type: 3}
   destroySelfOnDamage: 1
-  destroySelfOnContact: 0
+  destroySelfOnContact: 1

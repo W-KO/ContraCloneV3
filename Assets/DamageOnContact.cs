@@ -7,6 +7,7 @@ public class DamageOnContact : MonoBehaviour
 {
 
     public int damageLayerMask;
+    public int contactLayerMask;
     public int damageAmount = 1;
     public Collider2D HurtBox;
 
@@ -35,31 +36,32 @@ public class DamageOnContact : MonoBehaviour
             {
                 Damageable HP = collision.gameObject.GetComponent<Damageable>();
 
-                HP.takeDamage(5);
+                HP.takeDamage(damageAmount);
 
                 Debug.Log("This Works Too!!");
 
-            }
-            if (SpawnOnDamage)
-            {
-                //spawn prefab at our position
-                Instantiate(SpawnOnDamage, transform.position, Quaternion.identity);
-            }
-            else
-            {
-                if(destroySelfOnContact)
+                if (SpawnOnDamage)
                 {
-                    Destroy(gameObject);
+                    //spawn prefab at our position
+                    Instantiate(SpawnOnDamage, transform.position, Quaternion.identity);
+                }
+                
+                if (destroySelfOnDamage)
+                {
+                        Destroy(gameObject);
                 }
 
-                if(SpawnOnContact) //hit something non damagable
-                {
-                    Instantiate(SpawnOnContact, transform.position, Quaternion.identity);
-                }
+
             }
+            
+
+        }
+        else if (destroySelfOnContact && collision.gameObject.layer == contactLayerMask)
+        {
+            Destroy(gameObject);
         }
 
-        
+
 
     }
 }
