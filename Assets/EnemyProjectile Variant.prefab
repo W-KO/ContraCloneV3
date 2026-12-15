@@ -16,6 +16,10 @@ PrefabInstance:
       propertyPath: speed
       value: 15
       objectReference: {fileID: 0}
+    - target: {fileID: 2696944861426097595, guid: 507e7814fb9414647b4b89e15bf2ab28, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 4b8d480d7d154404b94df6454d1f4ee8, type: 3}
     - target: {fileID: 3678422139514077994, guid: 507e7814fb9414647b4b89e15bf2ab28, type: 3}
       propertyPath: m_Sprite
       value: 
