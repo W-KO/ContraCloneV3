@@ -14,11 +14,13 @@ public class CharacterMovement : MonoBehaviour
 
     // animation
     public SpriteRenderer spriteRenderer; // set inspector
+    public Animator animator;
 
     private void Start()
     {
         terrainLayerMask = LayerMask.GetMask("Terrain");
         rb = GetComponent<Rigidbody2D>(); // Method to find the Rigidbody2D component attached to the GameObject
+        animator = GetComponent<Animator>();
     }
 
     void Update() // Each frame e.g. 60 Hz
@@ -32,6 +34,28 @@ public class CharacterMovement : MonoBehaviour
         {
             spriteRenderer.flipX = false;
         }
+
+        if (animator)
+        {
+            if (isGrounded)
+            {
+                if (moveInput.x != 0)
+                {
+                    animator.Play("Run");
+                }
+                else
+                {
+                    animator.Play("Idle");
+                }
+
+            }
+            else
+            {
+                animator.Play("Jump");
+            }
+            
+        }
+       
 
         rb.linearVelocityX = moveInput.x * moveSpeed;
 

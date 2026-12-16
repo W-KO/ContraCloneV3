@@ -360,6 +360,7 @@ MonoBehaviour:
   groundCheck: {fileID: 4835654001567854494}
   terrainLayerMask: 0
   spriteRenderer: {fileID: 5132106616831895848}
+  animator: {fileID: 4750491271496015816}
 --- !u!114 &6034089354514323475
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -397,6 +398,11 @@ MonoBehaviour:
 --- !u!4 &2945944054442122234 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2772759046804968322, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+  m_PrefabInstance: {fileID: 1051811702963554424}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &4750491271496015816 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: -3497630533358135376, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
   m_PrefabInstance: {fileID: 1051811702963554424}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &4835654001567854494 stripped
