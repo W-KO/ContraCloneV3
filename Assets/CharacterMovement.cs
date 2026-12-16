@@ -12,6 +12,9 @@ public class CharacterMovement : MonoBehaviour
     public Transform groundCheck;
     public int terrainLayerMask;
 
+    // audio source
+    public AudioSource runAudio;
+
     // animation
     public SpriteRenderer spriteRenderer; // set inspector
     public Animator animator;
@@ -25,6 +28,19 @@ public class CharacterMovement : MonoBehaviour
 
     void Update() // Each frame e.g. 60 Hz
     {
+
+        //want footsteps to play when running
+        if (moveInput.x != 0)
+        {
+            if (runAudio)
+            {
+                if (!runAudio.isPlaying)
+                {
+                    runAudio.Play();
+                }
+            }
+        }
+
         //flip movement
         if (moveInput.x < 0)
         {
@@ -34,7 +50,7 @@ public class CharacterMovement : MonoBehaviour
         {
             spriteRenderer.flipX = false;
         }
-
+        // animation for movement
         if (animator)
         {
             if (isGrounded)

@@ -69,7 +69,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 7.38
+  orthographic size: 6
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2
@@ -281,6 +281,18 @@ PrefabInstance:
       propertyPath: m_IsTrigger
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4776040313074533645, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: m_Pitch
+      value: 1.42
+      objectReference: {fileID: 0}
+    - target: {fileID: 4776040313074533645, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: Priority
+      value: 160
+      objectReference: {fileID: 0}
+    - target: {fileID: 4776040313074533645, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: m_Volume
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4808925715568625821, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
       propertyPath: m_Name
       value: Gun
@@ -359,6 +371,7 @@ MonoBehaviour:
   moveInput: {x: 0, y: 0}
   groundCheck: {fileID: 4835654001567854494}
   terrainLayerMask: 0
+  runAudio: {fileID: 5539197159493930357}
   spriteRenderer: {fileID: 5132106616831895848}
   animator: {fileID: 4750491271496015816}
 --- !u!114 &6034089354514323475
@@ -413,6 +426,11 @@ Transform:
 --- !u!212 &5132106616831895848 stripped
 SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 5305291957156684112, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+  m_PrefabInstance: {fileID: 1051811702963554424}
+  m_PrefabAsset: {fileID: 0}
+--- !u!82 &5539197159493930357 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 4776040313074533645, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
   m_PrefabInstance: {fileID: 1051811702963554424}
   m_PrefabAsset: {fileID: 0}
 --- !u!50 &8246125549714744768 stripped
