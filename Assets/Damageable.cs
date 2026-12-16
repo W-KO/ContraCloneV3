@@ -9,6 +9,11 @@ public class Damageable : MonoBehaviour
 
     public UnityEngine.Events.UnityEvent onDeath;
 
+
+    public Camera MainCam;
+    public GameObject LoseScreen;
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public void Start()
     {
@@ -22,7 +27,12 @@ public class Damageable : MonoBehaviour
     {
         if (HitPoints <= 0)
         {
-            //onDeath.Invoke();
+            if (gameObject.tag == "Player")
+            {
+                onDeath.Invoke();
+                onPlayerDeath();
+            }
+            
             Destroy(gameObject);
 
         }
@@ -32,5 +42,14 @@ public class Damageable : MonoBehaviour
     {
         HitPoints -= amount;
     }
+
+
+    void onPlayerDeath()
+    {
+        MainCam.transform.SetParent(null, false);
+        LoseScreen.SetActive(true);
+        Destroy(gameObject);
+    }
+
 
 }
