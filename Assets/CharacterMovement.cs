@@ -12,6 +12,9 @@ public class CharacterMovement : MonoBehaviour
     public Transform groundCheck;
     public int terrainLayerMask;
 
+    // animation
+    public SpriteRenderer spriteRenderer; // set inspector
+
     private void Start()
     {
         terrainLayerMask = LayerMask.GetMask("Terrain");
@@ -20,6 +23,16 @@ public class CharacterMovement : MonoBehaviour
 
     void Update() // Each frame e.g. 60 Hz
     {
+        //flip movement
+        if (moveInput.x < 0)
+        {
+            spriteRenderer.flipX = true;
+        }
+        else if (moveInput.x > 0) 
+        {
+            spriteRenderer.flipX = false;
+        }
+
         rb.linearVelocityX = moveInput.x * moveSpeed;
 
         Collider2D groundCollision = Physics2D.OverlapCircle(
